@@ -1,0 +1,24 @@
+{
+  "conversation": [
+    {
+      "speaker": "Kabir",
+      "text": "Namaste doston! Aaj hum baat karenge Virat Kohli ke baare mein."
+    },
+    {
+      "speaker": "Ananya",
+      "text": "Arre waah! {topic}? Yeh toh hot topic hai yaar!"
+    },
+    {
+      "speaker": "Kabir",
+      "text": "Bilkul! Suna hai maamla garam hai. IPL kings hain yeh log."
+    },
+    {
+      "speaker": "Ananya",
+      "text": "Haha, sahi kaha. Mumbai ka magic hi alag hai boss."
+    },
+    {
+      "speaker": "Kabir",
+      "text": "Chalo let's dive deep via this demo script!"
+    }
+  ]
+}
